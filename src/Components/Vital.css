@@ -1,0 +1,94 @@
+.vitals-container {
+  width: 70%;
+  margin: 40px 0 40px auto; /* auto margin-left to push container to right */
+  padding: 30px;
+  background-color: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* keep content aligned left inside the container */
+}
+
+.vitals-container h1 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.vitals-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  flex: 1 1 100%;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.input-unit {
+  display: flex;
+  align-items: center;
+}
+
+.input-unit input {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.input-unit span {
+  margin-left: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+textarea {
+  min-height: 80px;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+.vitals-btn {
+  background-color: #0086F8;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-top: 20px;
+  transition: background-color 0.3s;
+}
+
+.vitals-btn:hover {
+  background-color: #005bb5;
+}
+

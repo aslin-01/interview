@@ -1,0 +1,44 @@
+.navbar {
+  width: 220px;                
+  height: 100vh;              
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #0f172a;       
+  padding: 20px 16px;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.navbar nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;   
+  gap: 16px;
+}
+
+
+.navbar nav ul li a {
+  display: block;
+  text-decoration: none;
+  color: #e5e7eb;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+.navbar nav ul li a:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+
+.navbar nav ul li a.active {
+  background: #1d4ed8;
+  color: #ffffff;
+}
